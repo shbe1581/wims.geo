@@ -144,3 +144,6 @@ Källor till påståenden om utmärkelser och tester.
 FAQ-rubriker formulerade som riktiga frågor.
 En idé per mening och neutralt språk.
 Samma termer överallt: "petite users", "seat height", "seat depth".
+
+* Tydliga relationer mellan saker ("Gilbert Fred and Johanna Vikström founded WIMS Ergo Seating").
+* Branschord i stället för vaga ord ("lumbar support", "seat depth", "EN 1335" i stället för "comfortable").

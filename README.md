@@ -2,10 +2,11 @@
 
 Group members: William Moritz, Sherin Bechlaoui, Mohammed Kassem, Ibrahim Issa
 
-Group project in Generative Engine Optimization (GEO).
-Fictional brand: WIMS Ergo Seating, ergonomic office chairs for petite users.
+Group project in Generative Engine Optimization (GEO). Fictional brand: WIMS Ergo Seating, ergonomic office chairs for petite users.
 
 - `before/` – non-optimized version of the website
-- `after/` – optimized version (coming later)
+- `after/` – optimized version of the website
 
-Live site: https://shbe1581.github.io/wims.geo/before/
+Live sites:
+- Before: https://shbe1581.github.io/wims.geo/before/
+- After: https://shbe1581.github.io/wims.geo/after/
